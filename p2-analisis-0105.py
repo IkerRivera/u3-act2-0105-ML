@@ -1,6 +1,7 @@
 # importar librerias
 import pandas as pd
 import numpy as np
+print("Iker Montoya 0105 ")
 
 print("Analisis de datos transacciones Iker Montoya NC=0105")
 
